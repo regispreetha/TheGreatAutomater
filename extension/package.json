@@ -1,0 +1,24 @@
+{
+  "name": "automation-tester-extension",
+  "version": "1.0.0",
+  "description": "Browser extension for recording user interactions and inspecting elements",
+  "scripts": {
+    "build": "echo 'Extension files are ready. Load the extension folder in Chrome/Firefox.'",
+    "watch": "echo 'Watching for changes...'",
+    "lint": "eslint *.js content-scripts/*.js background/*.js popup/*.js"
+  },
+  "keywords": [
+    "automation",
+    "testing",
+    "recorder",
+    "element-inspector",
+    "playwright",
+    "selenium",
+    "cypress"
+  ],
+  "author": "The Great Automater",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  }
+}

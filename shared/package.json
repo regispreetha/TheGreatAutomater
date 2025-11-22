@@ -1,0 +1,22 @@
+{
+  "name": "@automation-tester/shared",
+  "version": "1.0.0",
+  "description": "Shared utilities for automation testing framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "echo 'Shared utilities built'"
+  },
+  "keywords": [
+    "automation",
+    "testing",
+    "selectors",
+    "utilities"
+  ],
+  "author": "The Great Automater",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

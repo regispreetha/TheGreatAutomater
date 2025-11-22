@@ -1,0 +1,235 @@
+/**
+ * Automation Tester - Overlay Styles
+ */
+
+/* Reset styles for overlay elements */
+.automation-overlay-container,
+.automation-overlay-container *,
+.automation-inspector-overlay,
+.automation-inspector-panel,
+.automation-inspector-panel *,
+.automation-notification,
+.automation-step-notification {
+  all: initial;
+  box-sizing: border-box;
+}
+
+/* Overlay Container */
+.automation-overlay-container {
+  position: fixed !important;
+  top: 20px !important;
+  left: 20px !important;
+  z-index: 999997 !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif !important;
+  user-select: none !important;
+  pointer-events: auto !important;
+}
+
+/* Status Indicator */
+.automation-status-indicator {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  padding: 12px 20px !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  animation: slideIn 0.3s ease-out !important;
+}
+
+/* Step Counter */
+.automation-step-counter {
+  padding: 8px 16px !important;
+  border-radius: 6px !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  margin-top: 8px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Control Panel */
+.automation-control-panel {
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+  margin-top: 12px !important;
+  overflow: hidden !important;
+}
+
+.automation-control-panel button {
+  width: 100% !important;
+  padding: 10px 16px !important;
+  border: none !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  cursor: pointer !important;
+  transition: opacity 0.2s ease, transform 0.1s ease !important;
+}
+
+.automation-control-panel button:hover {
+  opacity: 0.9 !important;
+}
+
+.automation-control-panel button:active {
+  transform: scale(0.98) !important;
+}
+
+/* Inspector Highlight Overlay */
+.automation-inspector-overlay {
+  position: absolute !important;
+  border: 2px solid #2196f3 !important;
+  background: rgba(33, 150, 243, 0.1) !important;
+  pointer-events: none !important;
+  z-index: 999998 !important;
+  transition: all 0.1s ease !important;
+}
+
+/* Inspector Panel */
+.automation-inspector-panel {
+  position: fixed !important;
+  bottom: 20px !important;
+  right: 20px !important;
+  width: 400px !important;
+  max-height: 600px !important;
+  background: white !important;
+  border: 1px solid #ddd !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+  z-index: 999999 !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  overflow: auto !important;
+  animation: fadeIn 0.3s ease-out !important;
+}
+
+.automation-inspector-panel h3,
+.automation-inspector-panel h4 {
+  font-weight: 600 !important;
+  color: #333 !important;
+}
+
+/* Notifications */
+.automation-notification,
+.automation-step-notification {
+  position: fixed !important;
+  top: 20px !important;
+  right: 20px !important;
+  padding: 12px 20px !important;
+  border-radius: 4px !important;
+  z-index: 999999 !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  font-size: 14px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2) !important;
+  animation: slideIn 0.3s ease-out !important;
+}
+
+.automation-notification-success {
+  background: #4caf50 !important;
+  color: white !important;
+}
+
+.automation-notification-warning {
+  background: #ff9800 !important;
+  color: white !important;
+}
+
+.automation-notification-info {
+  background: #2196f3 !important;
+  color: white !important;
+}
+
+.automation-notification-error {
+  background: #f44336 !important;
+  color: white !important;
+}
+
+.automation-step-notification {
+  background: rgba(0, 0, 0, 0.85) !important;
+  color: white !important;
+  font-size: 13px !important;
+  max-width: 300px !important;
+}
+
+/* Animations */
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOut {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.1);
+  }
+}
+
+/* Scrollbar styling for inspector panel */
+.automation-inspector-panel::-webkit-scrollbar {
+  width: 8px !important;
+}
+
+.automation-inspector-panel::-webkit-scrollbar-track {
+  background: #f1f1f1 !important;
+}
+
+.automation-inspector-panel::-webkit-scrollbar-thumb {
+  background: #888 !important;
+  border-radius: 4px !important;
+}
+
+.automation-inspector-panel::-webkit-scrollbar-thumb:hover {
+  background: #555 !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .automation-inspector-panel {
+    width: calc(100vw - 40px) !important;
+    max-width: 400px !important;
+  }
+
+  .automation-overlay-container {
+    top: 10px !important;
+    left: 10px !important;
+  }
+}

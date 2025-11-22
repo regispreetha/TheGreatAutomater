@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+out/
+generated-tests/
+
+# Test outputs
+test-results/
+screenshots/
+videos/
+reports/
+exports/
+.playwright/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Electron
+desktop-app/dist/
+
+# Extension build
+extension/dist/
+
+# Web dashboard
+web-dashboard/frontend/dist/
+web-dashboard/backend/dist/

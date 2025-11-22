@@ -1,0 +1,35 @@
+{
+  "name": "@automation-tester/cli",
+  "version": "1.0.0",
+  "description": "CLI tool for automation testing framework - CI/CD integration",
+  "main": "index.js",
+  "bin": {
+    "auto-test": "./bin/auto-test.js"
+  },
+  "scripts": {
+    "build": "echo 'CLI built successfully'",
+    "test": "jest",
+    "link": "npm link"
+  },
+  "keywords": [
+    "automation",
+    "testing",
+    "cli",
+    "playwright",
+    "ci-cd"
+  ],
+  "author": "The Great Automater",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "inquirer": "^8.2.5",
+    "playwright": "^1.40.1",
+    "fs-extra": "^11.2.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
